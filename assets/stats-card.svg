@@ -1,0 +1,14 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub stats card">
+  <rect width="1200" height="220" rx="20" fill="#0D1117"/>
+  <text x="60" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">GitHub Stats</text>
+  <rect x="60" y="80" width="500" height="110" rx="14" fill="#161B22" stroke="#2F81F7"/>
+  <rect x="590" y="80" width="550" height="110" rx="14" fill="#161B22" stroke="#58A6FF"/>
+  <text x="90" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#C9D1D9">Commits</text>
+  <text x="90" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#7EE787">150+</text>
+  <text x="290" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#C9D1D9">Repos</text>
+  <text x="290" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#58A6FF">24</text>
+  <text x="620" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#C9D1D9">Python</text>
+  <text x="620" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#7EE787">80%</text>
+  <text x="820" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#C9D1D9">Bots</text>
+  <text x="820" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#58A6FF">12</text>
+</svg>
