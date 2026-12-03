@@ -56,8 +56,6 @@ Sou um desenvolvedor focado em Python, automações, bots e soluções práticas
 
 ![GitHub Streak](https://img.shields.io/badge/GitHub%20Streak-Active%20Developer-00D084?style=for-the-badge&logo=github)
 
-> Observação: os cards dinâmicos do GitHub podem aparecer como texto em previews locais por causa do carregamento externo. No GitHub, eles renderizam normalmente.
-
 ---
 
 ## Contato
